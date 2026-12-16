@@ -1,0 +1,23 @@
+bin/
+obj/
+*.db
+*.db-shm
+*.db-wal
+*.user
+.vs/
+
+frontend/node_modules/
+frontend/dist/
+
+.DS_Store
+
+# Local credentials, data and artifacts
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.db-journal
+*.pem
+*.pfx
+*.p12
+output/

@@ -1,0 +1,104 @@
+.schoolpro-landing {
+  min-height: 100svh;
+  padding: clamp(1.25rem, 4vw, 3.5rem);
+  background: #f4f6fc;
+  color: #111e39;
+}
+
+.schoolpro-landing-brand,
+.schoolpro-landing-hero {
+  max-width: 82rem;
+  margin-inline: auto;
+}
+
+.schoolpro-landing-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 1.2rem;
+  font-weight: 750;
+  letter-spacing: -0.035em;
+}
+
+.schoolpro-landing-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 6rem);
+  margin-block-start: clamp(2.5rem, 7vw, 6rem);
+}
+
+.schoolpro-landing-intro h1 {
+  max-width: 10ch;
+  margin: 0;
+  font-size: clamp(2.8rem, 5.3vw, 5.7rem);
+  font-weight: 760;
+  letter-spacing: -0.075em;
+  line-height: 0.99;
+}
+
+.schoolpro-landing-intro > p {
+  max-width: 32rem;
+  margin: 1.45rem 0 0;
+  color: #485773;
+  font-size: clamp(1rem, 1.45vw, 1.2rem);
+  line-height: 1.6;
+}
+
+.schoolpro-access {
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+  width: fit-content;
+  margin-block-start: clamp(1.65rem, 4vw, 2.75rem);
+  padding: 1rem 1.25rem 1rem 1rem;
+  border: 1px solid #d3ddfb;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.schoolpro-access-mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.65rem;
+  background: #1948cb;
+  color: #fff;
+  font-size: 1.25rem;
+}
+
+.schoolpro-access h2 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 720;
+}
+
+.schoolpro-access p {
+  margin: 0.2rem 0 0;
+  color: #485773;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.schoolpro-landing-photo {
+  margin: 0;
+  padding: 0.5rem;
+  border: 1px solid #d9e1f6;
+  border-radius: clamp(1.25rem, 3vw, 2.5rem);
+  background: #fff;
+}
+
+.schoolpro-landing-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.12;
+  border-radius: clamp(0.9rem, 2.6vw, 2rem);
+  object-fit: cover;
+}
+
+@media (max-width: 750px) {
+  .schoolpro-landing-hero { grid-template-columns: 1fr; }
+  .schoolpro-landing-intro h1 { max-width: 13ch; }
+  .schoolpro-landing-photo img { aspect-ratio: 1.55; }
+}
