@@ -1,6 +1,6 @@
-# SchoolPro ERP Showcase
+# SchoolPro ERP
 
-SchoolPro is a multi-school ERP for administrators, teachers and parents. This public portfolio edition uses generated school records and local demo accounts. It demonstrates school-specific branding and role-based access through a React web app and an ASP.NET Core API.
+SchoolPro is a multi-school ERP for administrators, teachers and parents. The local development environment uses generated school records and demo accounts. It demonstrates school-specific branding and role-based access through a React web app and an ASP.NET Core API.
 
 ## Workflows to try
 
@@ -12,7 +12,7 @@ SchoolPro is a multi-school ERP for administrators, teachers and parents. This p
 
 ## AI-assisted development
 
-This project was developed with AI assistance. The showcase gives interviewers the source and a runnable demo to discuss implementation decisions, including school scoping in the API, publishing controls for assessments, and the trade-offs of using generated fixtures for local testing.
+SchoolPro was developed with AI assistance. The code includes school-scoped data access, role-based permissions and an approval step for publishing assessment results.
 
 ## Run locally
 
@@ -33,9 +33,9 @@ npm --prefix frontend run dev
 Open [Demo School](http://localhost:5173/?school=demo-school), choose **Admin**, and sign in with the generated local fixture account.
 
 - Email: `admin@schoolpro.local`
-- Password: `Showcase-Local-Admin-2026!`
+- Password: `Demo-Local-Admin-2026!`
 
-The API uses a local SQLite database in Development and generates demo records on startup. Demo seeding in this edition is restricted to Development.
+The API uses a local SQLite database in Development and generates demo records on startup. Demo seeding runs in the Development environment.
 
 ## Project structure
 

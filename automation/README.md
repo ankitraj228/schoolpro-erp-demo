@@ -33,11 +33,11 @@ Defaults match the local demo seed data. Set environment variables to use anothe
 export SCHOOLPRO_BASE_URL="http://localhost:5173"
 export SCHOOLPRO_SCHOOL_NAME="CS DAV PUBLIC SCHOOL" # optional if only one school exists
 export SCHOOLPRO_ADMIN_EMAIL="admin@schoolpro.local"
-export SCHOOLPRO_ADMIN_PASSWORD="Showcase-Local-Admin-2026!"
+export SCHOOLPRO_ADMIN_PASSWORD="Demo-Local-Admin-2026!"
 export SCHOOLPRO_TEACHER_EMAIL="teacher@schoolpro.local"
-export SCHOOLPRO_TEACHER_PASSWORD="Showcase-Local-Teacher-2026!"
+export SCHOOLPRO_TEACHER_PASSWORD="Demo-Local-Teacher-2026!"
 export SCHOOLPRO_PARENT_EMAIL="parent.aj10a002@ajuniversity.local"
-export SCHOOLPRO_PARENT_PASSWORD="Showcase-Local-Parent-2026!"
+export SCHOOLPRO_PARENT_PASSWORD="Demo-Local-Parent-2026!"
 mvn test
 ```
 

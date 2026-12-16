@@ -17,9 +17,9 @@ public static class DbSeeder
             return;
         }
 
-        var admin = User("Priya Sharma", "admin@schoolpro.local", "Showcase-Local-Admin-2026!", UserRole.Admin);
-        var teacher = User("Rohan Mehta", "teacher@schoolpro.local", "Showcase-Local-Teacher-2026!", UserRole.Teacher);
-        var parent = User("Anita Das", "parent@schoolpro.local", "Showcase-Local-Parent-2026!", UserRole.Parent);
+        var admin = User("Priya Sharma", "admin@schoolpro.local", "Demo-Local-Admin-2026!", UserRole.Admin);
+        var teacher = User("Rohan Mehta", "teacher@schoolpro.local", "Demo-Local-Teacher-2026!", UserRole.Teacher);
+        var parent = User("Anita Das", "parent@schoolpro.local", "Demo-Local-Parent-2026!", UserRole.Parent);
         db.Users.AddRange(admin, teacher, parent, PlatformAdmin());
         db.SaveChanges();
 
@@ -85,7 +85,7 @@ public static class DbSeeder
     {
         FullName = "SchoolPro Support",
         Email = "platform@schoolpro.local",
-        PasswordHash = PasswordHasher.Hash("Showcase-Local-Platform-2026!"),
+        PasswordHash = PasswordHasher.Hash("Demo-Local-Platform-2026!"),
         Role = UserRole.Admin,
         IsPlatformAdmin = true
     };

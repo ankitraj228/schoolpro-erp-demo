@@ -8,7 +8,7 @@ public static class DemoDataSeeder
 {
     private const int StudentsPerSection = 30;
     private const int AttendanceDays = 20;
-    private const string ParentPassword = "Showcase-Local-Parent-2026!";
+    private const string ParentPassword = "Demo-Local-Parent-2026!";
     private static readonly int[] Grades = [5, 6, 7, 8, 9, 10];
     private static readonly char[] SchoolXSections = ['A', 'B'];
     private static readonly char[] SchoolYSections = ['C', 'D'];
@@ -31,9 +31,9 @@ public static class DemoDataSeeder
     public static void Seed(AppDbContext db)
     {
         var (demoSchool, riverstone, riverstoneCreated) = UpgradeSchoolIdentities(db);
-        EnsureAdmin(db, demoSchool.Id, "Priya Sharma", "admin@schoolpro.local", "Showcase-Local-Admin-2026!");
-        EnsureAdmin(db, demoSchool.Id, "Demo School Admin", "admin@demoschool.local", "Showcase-Local-DemoAdmin-2026!");
-        EnsureAdmin(db, riverstone.Id, "Aarav Khanna", "admin@schooly.local", "Showcase-Local-RiverstoneAdmin-2026!");
+        EnsureAdmin(db, demoSchool.Id, "Priya Sharma", "admin@schoolpro.local", "Demo-Local-Admin-2026!");
+        EnsureAdmin(db, demoSchool.Id, "Demo School Admin", "admin@demoschool.local", "Demo-Local-DemoAdmin-2026!");
+        EnsureAdmin(db, riverstone.Id, "Aarav Khanna", "admin@schooly.local", "Demo-Local-RiverstoneAdmin-2026!");
 
         var demoTeacher = GetTeacherId(db, demoSchool.Id);
         var riverstoneTeacher = GetTeacherId(db, riverstone.Id);
@@ -64,8 +64,8 @@ public static class DemoDataSeeder
         demo = previousX ?? demo ?? db.Schools.SingleOrDefault(item => item.Id == 1 && item.Slug == "aj-university");
         riverstone ??= previousY;
         var riverstoneCreated = riverstone is null;
-        demo = ApplySchoolBrand(db, demo, "Demo School", DemoSlug, "/school-x-logo.svg", "/showcase-campus.svg", "#092650", "#ffbf19");
-        riverstone = ApplySchoolBrand(db, riverstone, "Riverstone International School", RiverstoneSlug, "/school-y-logo.svg", "/showcase-campus.svg", "#282063", "#63dfd8");
+        demo = ApplySchoolBrand(db, demo, "Demo School", DemoSlug, "/school-x-logo.svg", "/demo-campus.svg", "#092650", "#ffbf19");
+        riverstone = ApplySchoolBrand(db, riverstone, "Riverstone International School", RiverstoneSlug, "/school-y-logo.svg", "/demo-campus.svg", "#282063", "#63dfd8");
 
         var riverstoneTeacher = db.Users.SingleOrDefault(item => item.Email == "teacher@schooly.local" && item.FullName == "School Y Demo Teacher");
         if (riverstoneTeacher is not null) riverstoneTeacher.FullName = "Riverstone Demo Teacher";
@@ -551,7 +551,7 @@ public static class DemoDataSeeder
         {
             FullName = schoolSlug == DemoSlug ? "Demo School Teacher" : "Riverstone Demo Teacher",
             Email = schoolSlug == DemoSlug ? "teacher@schoolx.local" : "teacher@schooly.local",
-            PasswordHash = PasswordHasher.Hash("Showcase-Local-Teacher-2026!"),
+            PasswordHash = PasswordHasher.Hash("Demo-Local-Teacher-2026!"),
             Role = UserRole.Teacher
         };
         db.Users.Add(user);

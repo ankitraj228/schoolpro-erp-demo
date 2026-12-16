@@ -13,19 +13,19 @@ public final class TestConfig {
         return value("schoolpro.admin.email", "SCHOOLPRO_ADMIN_EMAIL", "admin@schoolpro.local");
     }
     public static String adminPassword() {
-        return value("schoolpro.admin.password", "SCHOOLPRO_ADMIN_PASSWORD", "Showcase-Local-Admin-2026!");
+        return value("schoolpro.admin.password", "SCHOOLPRO_ADMIN_PASSWORD", "Demo-Local-Admin-2026!");
     }
     public static String teacherEmail() {
         return value("schoolpro.teacher.email", "SCHOOLPRO_TEACHER_EMAIL", "teacher@schoolpro.local");
     }
     public static String teacherPassword() {
-        return value("schoolpro.teacher.password", "SCHOOLPRO_TEACHER_PASSWORD", "Showcase-Local-Teacher-2026!");
+        return value("schoolpro.teacher.password", "SCHOOLPRO_TEACHER_PASSWORD", "Demo-Local-Teacher-2026!");
     }
     public static String parentEmail() {
         return value("schoolpro.parent.email", "SCHOOLPRO_PARENT_EMAIL", "parent.aj10a002@ajuniversity.local");
     }
     public static String parentPassword() {
-        return value("schoolpro.parent.password", "SCHOOLPRO_PARENT_PASSWORD", "Showcase-Local-Parent-2026!");
+        return value("schoolpro.parent.password", "SCHOOLPRO_PARENT_PASSWORD", "Demo-Local-Parent-2026!");
     }
     public static boolean headless() {
         return Boolean.parseBoolean(value("schoolpro.headless", "SCHOOLPRO_HEADLESS", "true"));

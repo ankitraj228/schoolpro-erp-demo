@@ -24,7 +24,7 @@ export function SchoolProLanding() {
         </section>
 
         <figure className="schoolpro-landing-photo">
-          <img src="/showcase-campus.svg" alt="Illustration of a school campus" fetchPriority="high" />
+          <img src="/demo-campus.svg" alt="Illustration of a school campus" fetchPriority="high" />
         </figure>
       </div>
     </main>

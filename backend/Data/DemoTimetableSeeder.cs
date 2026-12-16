@@ -52,7 +52,7 @@ internal static class DemoTimetableSeeder
         {
             FullName = name,
             Email = emails[index],
-            PasswordHash = PasswordHasher.Hash("Showcase-Local-Teacher-2026!"),
+            PasswordHash = PasswordHasher.Hash("Demo-Local-Teacher-2026!"),
             Role = UserRole.Teacher
         }).ToArray();
         db.SchoolMemberships.AddRange(teachers.Select(teacher => new SchoolMembership
