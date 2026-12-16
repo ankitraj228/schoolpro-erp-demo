@@ -14,6 +14,22 @@ SchoolPro is a multi-school ERP for administrators, teachers and parents. The lo
 
 SchoolPro was developed with AI assistance. The code includes school-scoped data access, role-based permissions and an approval step for publishing assessment results.
 
+## Demo School preview
+
+These screens use generated demo records.
+
+### School portal
+
+![Demo School portal with sign-in options for administrators, teachers, and families](docs/screenshots/demo-school-portal.png)
+
+### Admin overview
+
+![Admin dashboard with student and class counts, pending fees, and today's absences](docs/screenshots/demo-school-overview.png)
+
+### Attendance
+
+![Full-day attendance roster for a Demo School class](docs/screenshots/demo-school-attendance.png)
+
 ## Run locally
 
 Install the .NET 10 SDK and a Node.js version supported by Vite 8. From the repository root, start the API in one terminal. The signing key is generated for that session.
